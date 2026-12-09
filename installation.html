@@ -97,14 +97,12 @@
           </div>
           <div class="hamza-dropdown">
             <button class="hamza-dropdown-btn" type="button" aria-expanded="false">
-              Ecosystem
+              Resources
               <svg class="hamza-chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                 <polyline points="6 9 12 15 18 9"></polyline>
               </svg>
             </button>
             <div class="hamza-dropdown-menu">
-                <a href="https://github.com/hamza-sphinx-theme" class="hamza-dropdown-item">GitHub Repository</a>
-                <a href="https://pypi.org/project/hamza-sphinx-theme/" class="hamza-dropdown-item">PyPI Package</a>
                 <a href="https://www.sphinx-doc.org/" class="hamza-dropdown-item">Sphinx Official Docs</a>
             </div>
           </div>
@@ -180,10 +178,8 @@
         </div>
       </div>
       <div class="hamza-mobile-group">
-        <div class="hamza-mobile-group-title">Ecosystem</div>
+        <div class="hamza-mobile-group-title">Resources</div>
         <div class="hamza-mobile-group-links">
-            <a href="https://github.com/hamza-sphinx-theme" class="hamza-mobile-link">GitHub Repository</a>
-            <a href="https://pypi.org/project/hamza-sphinx-theme/" class="hamza-mobile-link">PyPI Package</a>
             <a href="https://www.sphinx-doc.org/" class="hamza-mobile-link">Sphinx Official Docs</a>
         </div>
       </div>
@@ -246,16 +242,6 @@
               UI Showcase
             </a>
           </li>
-          <li class="hamza-category-item">
-            <a href="https://github.com/hamza-sphinx-theme" class="hamza-category-link">
-              GitHub
-            </a>
-          </li>
-          <li class="hamza-category-item">
-            <a href="https://pypi.org/project/hamza-sphinx-theme/" class="hamza-category-link">
-              PyPI
-            </a>
-          </li>
       </ul>
     </div>
   </div>
@@ -272,7 +258,7 @@
 <ul class="current">
 <li class="toctree-l1 current"><a class="current reference internal" href="#">Installation</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="#requirements">Requirements</a></li>
-<li class="toctree-l2"><a class="reference internal" href="#install-via-pip">Install via pip</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#install-the-theme">Install the Theme</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#enable-in-conf-py">Enable in <code class="docutils literal notranslate"><span class="pre">conf.py</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="#build-documentation">Build Documentation</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#next-steps">Next Steps</a></li>
@@ -291,7 +277,7 @@
 <li class="toctree-l2"><a class="reference internal" href="configuration.html#sticky-category-sub-navbar">Sticky Category Sub-Navbar</a></li>
 <li class="toctree-l2"><a class="reference internal" href="configuration.html#collapsible-sidebar">Collapsible Sidebar</a></li>
 <li class="toctree-l2"><a class="reference internal" href="configuration.html#theme-color-presets">Theme Color Presets</a></li>
-<li class="toctree-l2"><a class="reference internal" href="configuration.html#dark-mode">Dark Mode</a></li>
+<li class="hamza-toctree-l2"><a class="reference internal" href="configuration.html#dark-mode">Dark Mode</a></li>
 <li class="toctree-l2"><a class="reference internal" href="configuration.html#mobile-responsive-drawer">Mobile Responsive Drawer</a></li>
 <li class="toctree-l2"><a class="reference internal" href="configuration.html#layout-direction-rtl-toggle">Layout Direction &amp; RTL Toggle</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="configuration.html#enabling-disabling-the-rtl-toggle">Enabling / Disabling the RTL Toggle</a></li>
@@ -364,16 +350,10 @@
 <li><p>Sphinx <strong>4.0</strong> or newer</p></li>
 </ul>
 </section>
-<section id="install-via-pip">
-<h2>Install via pip<a class="headerlink" href="#install-via-pip" title="Link to this heading">¶</a></h2>
-<p>Install the package directly into your virtual environment:</p>
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>pip<span class="w"> </span>install<span class="w"> </span>hamza-sphinx-theme
-</pre></div>
-</div>
-<p>For development or local editing:</p>
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/hamza-sphinx-theme.git
-<span class="nb">cd</span><span class="w"> </span>Hamza-sphinx-theme
-pip<span class="w"> </span>install<span class="w"> </span>-e<span class="w"> </span>.
+<section id="install-the-theme">
+<h2>Install the Theme<a class="headerlink" href="#install-the-theme" title="Link to this heading">¶</a></h2>
+<p>Install the package into your Python virtual environment using your provided distribution archive (<code class="docutils literal notranslate"><span class="pre">.whl</span></code> or <code class="docutils literal notranslate"><span class="pre">.tar.gz</span></code>):</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>pip<span class="w"> </span>install<span class="w"> </span>path/to/hamza_sphinx_theme-0.1.1-py3-none-any.whl
 </pre></div>
 </div>
 </section>
@@ -510,12 +490,9 @@ pip<span class="w"> </span>install<span class="w"> </span>-e<span class="w"> </s
             </ul>
           </div>
           <div class="hamza-footer-col">
-            <h4 class="hamza-footer-title">Ecosystem</h4>
+            <h4 class="hamza-footer-title">Resources</h4>
             <ul class="hamza-footer-links">
-                <li><a href="https://github.com/hamza-sphinx-theme">GitHub Repository</a></li>
-                <li><a href="https://pypi.org/project/hamza-sphinx-theme/">PyPI Releases</a></li>
                 <li><a href="https://www.sphinx-doc.org/">Sphinx Documentation</a></li>
-                <li><a href="https://opensource.org/licenses/MIT">MIT License</a></li>
             </ul>
           </div>
     </div>
@@ -526,8 +503,7 @@ pip<span class="w"> </span>install<span class="w"> </span>-e<span class="w"> </s
               <a href="index.html">Overview</a><span class="hamza-bottom-sep">|</span>
               <a href="#">Installation</a><span class="hamza-bottom-sep">|</span>
               <a href="configuration.html">Configuration</a><span class="hamza-bottom-sep">|</span>
-              <a href="showcase.html">Showcase</a><span class="hamza-bottom-sep">|</span>
-              <a href="https://opensource.org/licenses/MIT">License</a>
+              <a href="showcase.html">Showcase</a>
           </div>
         <div class="hamza-copyright">
             © Copyright 2026 Hamza Docs. All Rights Reserved.
